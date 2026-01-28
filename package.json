@@ -11,7 +11,7 @@
   "dependencies": {
     "@expo/html-elements": "^0.5.1",
     "@react-navigation/native-stack": "^6.9.14",
-    "expo": "^52.0.7",
+    "expo": "^54.0.32",
     "expo-dev-client": "~5.0.2",
     "expo-status-bar": "~2.0.0",
     "expo-updates": "~0.26.7",
