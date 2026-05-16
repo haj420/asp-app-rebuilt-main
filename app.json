@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "ASP",
+    "slug": "ASP",
+    "version": "8.0.12",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.autoformsandsupplies.asp",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.autoformsandsupplies.asp"
+    },
+    "runtimeVersion": "8.0.12",
+    "updates": {
+      "url": "https://u.expo.dev/45572ecb-125d-40bf-be7b-caf0e4dac577"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "45572ecb-125d-40bf-be7b-caf0e4dac577"
+      }
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 36,
+            "targetSdkVersion": 35,
+            "buildToolsVersion": "36.0.0"
+          },
+          "ios": {
+            "deploymentTarget": "15.1"
+          }
+        }
+      ]
+    ]
+  }
+}
